@@ -1,0 +1,16 @@
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\bin\Debug\net10.0\SagraEventi.exe
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\bin\Debug\net10.0\SagraEventi.deps.json
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\bin\Debug\net10.0\SagraEventi.runtimeconfig.json
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\bin\Debug\net10.0\SagraEventi.dll
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\bin\Debug\net10.0\SagraEventi.pdb
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\obj\Debug\net10.0\SagraEventi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\obj\Debug\net10.0\SagraEventi.AssemblyInfoInputs.cache
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\obj\Debug\net10.0\SagraEventi.AssemblyInfo.cs
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\obj\Debug\net10.0\SagraEventi.csproj.CoreCompileInputs.cache
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\obj\Debug\net10.0\SagraEventi.sourcelink.json
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\obj\Debug\net10.0\SagraEventi.dll
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\obj\Debug\net10.0\refint\SagraEventi.dll
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\obj\Debug\net10.0\SagraEventi.pdb
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\obj\Debug\net10.0\SagraEventi.genruntimeconfig.cache
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\obj\Debug\net10.0\ref\SagraEventi.dll
+C:\Users\14529937\catalogoesercizi-AlessandroMagrin\SagraEventi\SagraEventi\obj\Debug\net10.0\SagraEve.5DC2EC4C.Up2Date
